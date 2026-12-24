@@ -54,7 +54,7 @@ git clone https://github.com/wajeeha-batool2005/Slerp_Lerp
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd Slerp-Lerp
+cd Slerp_Lerp
 ```
 
 ### 3. Install Dependencies
